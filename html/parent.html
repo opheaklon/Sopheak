@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    
+    .parent h1{
+        color: coral;
+    }
+    .parent .text1{
+        color: blue;
+
+    }
+    h1,span,p{
+        color: aquamarine;
+    }
+    .parent > h1{
+        color:darkmagenta;
+    }
+    .parent > .cat{
+        color: greenyellow;
+        font-size: 20px;
+    }
+</style>
+<body>
+    <div class="parent">
+        <h1>This is text</h1>
+        <span class="text1">This is span</span>
+    </div>
+
+    <h1>This is h1</h1>
+    <span>This is span</span>
+    <p>Thhis is p</p>
+
+    <div class="parent">
+        <h1>This is h1</h1>
+        <div class="cat">This is cat
+            <h1>This is H1</h1>
+        </div>
+        <h2>This is h1</h2>
+    </div>
+
+
+
+
+</body>
+</html>

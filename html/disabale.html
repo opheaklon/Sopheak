@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    h1::before{
+        content: "😘";
+    }
+    h1::after{
+        content: "❤️‍🩹";
+    }
+    h2::first-letter{
+        color: blueviolet;
+    }
+    h2::first-line{
+        color: brown;
+    }
+    h3::selection{
+        background-color: pink;
+        color: aqua;
+    }
+    input::placeholder{
+        font-size: 20px;
+        color: coral;
+    }
+    .box{
+        width: 200px;
+        height: 300px;
+        background-color: aquamarine;
+        transition: all 0.9s ease-in-out;
+    }
+    .box:hover{
+        background-color: chartreuse;
+        
+    }
+    button{
+        width: 300px;
+        height: 300px;
+        background-color: aquamarine;
+        transition: all 0.4s ease-in-out;
+    }
+    button:hover{
+        background-color: blue;
+        transform: scale(1.4);
+       
+    }
+    .box1{
+        width: 600px;
+        height: 600px;
+        background-color: chocolate;
+        animation: boxAnimate 0.5s ease-in-out infinite ;
+
+    }
+    @keyframes boxAnimate{
+        0%{
+            background-color: aqua;
+        }20%{
+            background-color: coral;
+        }50%{
+            background-color: darkorchid;
+        }80%{
+            background-color: black;
+        }100%{
+            background-color: chartreuse;
+        }
+    }
+    
+</style>
+<body>
+    <input disabled placeholder="Username" type="text">
+    <button disabled>click me</button>
+
+    <h1>7 day ago</h1>
+    <h2>Lorem, ipsum dolor.</h2>
+    <h3>Lorem ipsum dolor sit Lorem ipsum dolor sit amet consectetur, adipisicing elit. Vitae nostrum similique praesentium sunt asperiores ut quo aut ex at quae?.</h3>
+    <input  placeholder="Username" type="text">
+    <div class="box"></div>
+    <button>click me</button>
+
+    <div class="box1"></div>
+</body>
+</html>
